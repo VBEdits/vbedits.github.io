@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loregiver</title>
+<style>
+  :root {
+    --fondo: #faf9f7;
+    --texto: #1b1a19;
+    --suave: #6a6762;
+    --linea: #e3e0da;
+    --acento: #1f5e4a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --fondo: #141513;
+      --texto: #eceae5;
+      --suave: #9b968d;
+      --linea: #2c2e2b;
+      --acento: #68c3a3;
+    }
+  }
+  :root[data-theme="dark"] {
+    --fondo: #141513;
+    --texto: #eceae5;
+    --suave: #9b968d;
+    --linea: #2c2e2b;
+    --acento: #68c3a3;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 16px;
+  }
+  main { width: 100%; max-width: 38rem; padding: 12vh 0 6rem; }
+  h1 {
+    font-size: clamp(2rem, 7vw, 2.75rem);
+    letter-spacing: -0.02em;
+    margin: 0 0 .25rem;
+    text-wrap: balance;
+  }
+  .lema { color: var(--suave); margin: 0 0 3rem; }
+  h2 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .09em;
+    color: var(--suave);
+    font-weight: 600;
+    margin: 0 0 1rem;
+  }
+  ul { list-style: none; margin: 0 0 3rem; padding: 0; }
+  li { border-top: 1px solid var(--linea); }
+  li:last-child { border-bottom: 1px solid var(--linea); }
+  a.fila {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+    align-items: baseline;
+    padding: .9rem 0;
+    color: inherit;
+    text-decoration: none;
+  }
+  a.fila:hover .nombre, a.fila:focus-visible .nombre {
+    color: var(--acento);
+    text-decoration: underline;
+  }
+  a.fila:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+  .nombre { font-weight: 600; }
+  .nota { color: var(--suave); font-size: .9rem; }
+  footer {
+    color: var(--suave);
+    font-size: .85rem;
+    border-top: 1px solid var(--linea);
+    padding-top: 1.25rem;
+  }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Loregiver</h1>
+  <p class="lema">Juegos y programas de jjvilbe.</p>
+
+  <h2>Publicado</h2>
+  <ul>
+    <li>
+      <a class="fila" href="https://play.google.com/store/apps/details?id=com.jjvilbe.barsandballs">
+        <span class="nombre">Bars &amp; Balls</span>
+        <span class="nota">Android &middot; Google Play</span>
+      </a>
+    </li>
+  </ul>
+
+  <h2>Legal</h2>
+  <ul>
+    <li>
+      <a class="fila" href="https://vbedits.github.io/loregiver-legal/bars-and-balls">
+        <span class="nombre">Política de privacidad de Bars &amp; Balls</span>
+      </a>
+    </li>
+  </ul>
+
+  <footer>
+    Contacto: <a href="mailto:jjvilbe@gmail.com">jjvilbe@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
