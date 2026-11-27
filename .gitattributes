@@ -1,0 +1,2 @@
+# El build del juego se sirve tal cual: nada de tocar finales de linea.
+bars-and-balls/** -text

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#4a2270"/>
+      <stop offset="55%" stop-color="#2a1b52"/>
+      <stop offset="100%" stop-color="#120c26"/>
+    </linearGradient>
+    <linearGradient id="barA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#a8ccff"/>
+      <stop offset="38%"  stop-color="#4a7cff"/>
+      <stop offset="100%" stop-color="#1f3fa8"/>
+    </linearGradient>
+    <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#7ff0e0"/>
+      <stop offset="38%"  stop-color="#00c2a8"/>
+      <stop offset="100%" stop-color="#00705f"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="36%" cy="30%" r="72%">
+      <stop offset="0%"   stop-color="#ffd7e0"/>
+      <stop offset="28%"  stop-color="#ff6b91"/>
+      <stop offset="72%"  stop-color="#ff3d6e"/>
+      <stop offset="100%" stop-color="#a8123f"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- resplandor de ambiente -->
+  <ellipse cx="200" cy="120" rx="190" ry="150" fill="#ff5fa2" opacity=".16" filter="url(#soft)"/>
+
+  <!-- barra superior con hueco, la bola cae por el -->
+  <g>
+    <rect x="34"  y="272" width="176" height="58" rx="29" fill="#000" opacity=".32" transform="translate(0,12)"/>
+    <rect x="302" y="272" width="176" height="58" rx="29" fill="#000" opacity=".32" transform="translate(0,12)"/>
+    <rect x="34"  y="272" width="176" height="58" rx="29" fill="url(#barA)"/>
+    <rect x="302" y="272" width="176" height="58" rx="29" fill="url(#barA)"/>
+    <rect x="46"  y="282" width="152" height="14" rx="7" fill="#fff" opacity=".34"/>
+    <rect x="314" y="282" width="152" height="14" rx="7" fill="#fff" opacity=".34"/>
+  </g>
+
+  <!-- barra inferior completa -->
+  <g>
+    <rect x="34" y="378" width="444" height="58" rx="29" fill="#000" opacity=".32" transform="translate(0,12)"/>
+    <rect x="34" y="378" width="444" height="58" rx="29" fill="url(#barB)"/>
+    <rect x="46" y="388" width="420" height="14" rx="7" fill="#fff" opacity=".32"/>
+  </g>
+
+  <!-- bola cayendo hacia el hueco -->
+  <ellipse cx="256" cy="248" rx="60" ry="22" fill="#ff3d6e" opacity=".18" filter="url(#soft)"/>
+  <circle cx="256" cy="186" r="62" fill="url(#ball)"/>
+  <ellipse cx="234" cy="160" rx="22" ry="15" fill="#fff" opacity=".62" transform="rotate(-22 234 160)"/>
+  <circle cx="286" cy="214" r="7" fill="#fff" opacity=".38"/>
+</svg>

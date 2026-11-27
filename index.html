@@ -73,6 +73,37 @@
   a.fila:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
   .nombre { font-weight: 600; }
   .nota { color: var(--suave); font-size: .9rem; }
+  /* El bloque destacado existe para una sola cosa: que se pueda jugar sin
+     instalar nada. "Descargate mi app" no lo pulsa nadie; "juegalo aqui" si. */
+  .destacado {
+    border: 1px solid var(--linea);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin: 0 0 3rem;
+  }
+  .destacado h2 { margin-bottom: .8rem; }
+  .dtitulo { font-size: 1.35rem; font-weight: 600; margin: 0 0 .4rem; }
+  .dlema { color: var(--suave); margin: 0 0 1.4rem; }
+  .dacciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .9rem 1.25rem;
+    align-items: center;
+    margin: 0;
+  }
+  .boton {
+    display: inline-block;
+    background: var(--acento);
+    color: var(--fondo);
+    text-decoration: none;
+    font-weight: 600;
+    padding: .7rem 1.4rem;
+    border-radius: 999px;
+  }
+  .boton:hover { filter: brightness(1.08); }
+  .boton:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+  .secundario { color: var(--suave); font-size: .9rem; }
+  .secundario:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
   footer {
     color: var(--suave);
     font-size: .85rem;
@@ -87,15 +118,21 @@
   <h1>Loregiver</h1>
   <p class="lema">Juegos y programas de jjvilbe.</p>
 
-  <h2>Publicado</h2>
-  <ul>
-    <li>
-      <a class="fila" href="https://play.google.com/store/apps/details?id=com.jjvilbe.barsandballs">
-        <span class="nombre">Bars &amp; Balls</span>
-        <span class="nota">Android &middot; Google Play</span>
+  <section class="destacado">
+    <h2>Juega ahora</h2>
+    <p class="dtitulo">Bars &amp; Balls</p>
+    <p class="dlema">
+      Cuela las bolas por el hueco y rompe las barras antes de que la pila te
+      entierre. Una partida dura dos minutos y se juega en el navegador, sin
+      instalar nada.
+    </p>
+    <p class="dacciones">
+      <a class="boton" href="./bars-and-balls/">Jugar en el navegador</a>
+      <a class="secundario" href="https://play.google.com/store/apps/details?id=com.jjvilbe.barsandballs">
+        o descárgalo en Google Play
       </a>
-    </li>
-  </ul>
+    </p>
+  </section>
 
   <h2>Legal</h2>
   <ul>
